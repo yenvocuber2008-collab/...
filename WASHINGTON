@@ -1,0 +1,27 @@
+# CTF Write-up: WASHINGTON
+* **Thể loại (Category):** OSINT
+* **Độ khó / Điểm số:** Easy / 100 pts
+* **Mô tả:** Money talks, but this one has quite the story
+---
+
+## I. Tổng quan 
+Ảnh tờ tiền 1 USD
+
+## II. Phân tích chi tiết và bằng chứng kỹ thuật
+## 1. Quan sát, phân tích hình ảnh có 1 dãy số seri
+```text 
+ L39718421J
+```
+## 2. 
+Nhập dãy số seri và tìm kiếm bằng Google
+->Kết quả tìm kiếm dẫn đến trang web: 
+https://thecashtracker.com/bill/L39718421J
+Trang web cung cấp thông tin về sightings, miles & days của tờ tiền đã được báo cao
+## 3. Phân tích kết quả thu thập được 
+Kiểm tra các sightings tờ tiền đã đi qua trước ngày 26/12 
+-Sightings: Tổng số lần các vị trí đã đi qua 
+-Cities: Tổng các thành phố khác nhau tờ tiền đã đi qua
+-States: Tổng các tiểu bang khác nhau tờ tiền đã đi qua
+-Miles: Tổng số dặm tờ tiền đã đi
+-Days: Tổng số ngày tờ tiền đã đi 
+> **Flag:** `idk{4_3_2_5948_460}`
